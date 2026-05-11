@@ -57,7 +57,7 @@
 ##  Connect With Me
 - LinkedIn: https://www.linkedin.com/in/vinoth-kanna-b-561497402/
 - Email: vinothkanna1705@gmail.com
-- GitHub: Vinoth-Kanna
+- GitHub: https://github.com/vinothkanna7/Vinoth-Kanna
 
 ---
 
